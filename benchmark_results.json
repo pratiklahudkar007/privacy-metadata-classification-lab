@@ -1,0 +1,93 @@
+{
+  "train": 1600,
+  "validation": 600,
+  "test": 700,
+  "domains": {
+    "train": [
+      "finance",
+      "crm",
+      "support",
+      "hr"
+    ],
+    "validation": [
+      "training",
+      "clinic_admin"
+    ],
+    "test": [
+      "logistics",
+      "claims"
+    ]
+  },
+  "lo": 0.15,
+  "hi": 0.525,
+  "validation_policy": {
+    "n": 600,
+    "positives": 243,
+    "negative": 357,
+    "clear": 260,
+    "restrict": 226,
+    "review": 114,
+    "false_clear": 10,
+    "false_restrict": 28,
+    "false_clear_rate": 0.04115,
+    "false_restrict_rate": 0.07843,
+    "coverage": 0.81
+  },
+  "test_policy": {
+    "n": 700,
+    "positives": 256,
+    "negative": 444,
+    "clear": 362,
+    "restrict": 215,
+    "review": 123,
+    "false_clear": 18,
+    "false_restrict": 25,
+    "false_clear_rate": 0.07031,
+    "false_restrict_rate": 0.05631,
+    "coverage": 0.82429
+  },
+  "domains_test": {
+    "claims": {
+      "n": 350,
+      "positives": 126,
+      "negative": 224,
+      "clear": 184,
+      "restrict": 107,
+      "review": 59,
+      "false_clear": 9,
+      "false_restrict": 12,
+      "false_clear_rate": 0.07143,
+      "false_restrict_rate": 0.05357,
+      "coverage": 0.83143
+    },
+    "logistics": {
+      "n": 350,
+      "positives": 130,
+      "negative": 220,
+      "clear": 178,
+      "restrict": 108,
+      "review": 64,
+      "false_clear": 9,
+      "false_restrict": 13,
+      "false_clear_rate": 0.06923,
+      "false_restrict_rate": 0.05909,
+      "coverage": 0.81714
+    }
+  },
+  "profile_plus_header": {
+    "ap": 0.9151,
+    "auc": 0.9396,
+    "brier": 0.0933
+  },
+  "header_only": {
+    "ap": 0.5235,
+    "auc": 0.6501,
+    "brier": 0.2156
+  },
+  "forced_half": {
+    "n": 700,
+    "false_clear": 61,
+    "false_restrict": 30,
+    "review": 0
+  }
+}
